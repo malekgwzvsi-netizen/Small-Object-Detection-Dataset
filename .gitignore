@@ -1,0 +1,47 @@
+# 数据集文件
+*.arrow
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tiff
+*.tif
+*.gif
+*.webp
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# 大型压缩文件
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+*.parquet
+*.h5
+*.hdf5
+*.pth
+*.pt
+*.onnx
+
+# 数据集缓存
+**/data/
+**/.cache/
+**/.huggingface/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Git LFS
+.gitattributes

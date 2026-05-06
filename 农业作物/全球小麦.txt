@@ -1,0 +1,15 @@
+Global Wheat Head Detection (GWHD) 2021 Dataset
+
+论文: "Global Wheat Head Detection 2021: An Improved Dataset for Benchmarking Wheat Head Detection Methods"
+DOI: 10.34133/2021/9846158
+CC-BY 4.0 License
+
+数据集规模:
+- 6,000+ 张 1024x1024 的 RGB 图像
+- 275,000+ 个麦穗标注框
+- 覆盖 11 个国家
+
+下载渠道:
+1. Zenodo (官方): https://doi.org/10.5281/zenodo.5092309
+2. Hugging Face: https://huggingface.co/datasets/Etienne-David/GlobalWheatHeadDataset2021
+3. Kaggle: https://www.kaggle.com/c/global-wheat-detection

@@ -1,0 +1,10 @@
+我当前在配置小目标检测（特别是针对绝缘子、电力线、风电叶片等场景）的研究数据集。我需要你作为一个数据工程师，帮我完善当前 Dataset 目录的结构和内容。
+
+构建 Kaggle 下载管道：请帮我写一个 Python 脚本，利用 kaggle API 下载以下几个相关领域的数据集到对应的子目录中（例如：搜索与 'insulator defect detection'、'wind turbine blade' 或 'UAV small object' 相关的公开数据集）。请在执行前告诉我需要配置哪些环境变量（如 KAGGLE_USERNAME）。
+
+格式化与压缩：下载完成后，请检查数据结构。如果标注不是 YOLO 格式，请帮我写一段转换代码（如 COCO 转 YOLO）。处理完毕后，将每个数据集的主文件夹打包成 .zip 格式，命名规范为 [场景]_[数据集简写]_Dataset.zip。
+
+撰写总结报告：创建一个 DATASET_SUMMARY.md 文件，使用 Markdown 表格形式汇总所有已处理的数据集。表格需包含：所属分类（如工业缺陷检测）、数据集名称、数据量、适用场景（如：含有大量密集小目标）、来源 URL 以及压缩包的相对路径。
+api令牌 KGAT_6753e810a4b3e6646a565ec05a6366a3
+环境变量 export KAGGLE_API_TOKEN=KGAT_6753e810a4b3e6646a565ec05a6366a3
+使用方式kaggle competitions list
