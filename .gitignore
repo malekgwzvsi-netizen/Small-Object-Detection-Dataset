@@ -45,3 +45,34 @@ venv/
 
 # Git LFS
 .gitattributes
+
+# 额外数据集二进制格式
+*.npy
+*.npz
+*.pickle
+*.pkl
+*.mat
+*.csv
+
+# 下载脚本输出目录（脚本入Git，数据不入）
+download_scripts/output/
+download_scripts/*.zip
+download_scripts/*.tar
+download_scripts/*.tar.gz
+
+# 各分类数据目录（保持脚本和README，排除数据）
+工业缺陷检测/data/
+工业缺陷检测/*.zip
+水下图像/data/
+水下图像/*.zip
+遥感图像/data/
+遥感图像/*.zip
+
+# 临时下载目录
+tmp/
+temp/
+downloads/
+
+# Windows 系统文件
+Thumbs.db
+Desktop.ini
